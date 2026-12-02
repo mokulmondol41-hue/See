@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Multi Video Preview",
+  "description": "একটি সুন্দর ও সহজ YouTube Multi Video Preview App। যেকোনো ইউটিউব ভিডিওর লিংক এবং বক্সের সংখ্যা দিয়ে সমান সাইজের রেসপনসিভ গ্রিড প্রিভিউ তৈরি করুন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

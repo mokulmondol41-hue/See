@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">YouTube Multi Preview</string>
+    <string name="app_subtitle">মাল্টি ভিডিও প্রিভিউ গ্রিড</string>
+    <string name="video_url_label">YouTube Video Link</string>
+    <string name="video_url_hint">ভিডিওর লিংক পেস্ট করুন (যেমন: https://youtu.be/...)</string>
+    <string name="box_count_label">কতটি বক্স তৈরি করবেন?</string>
+    <string name="generate_button">Generate Grid</string>
+    <string name="clear_button">Clear All</string>
+    <string name="error_invalid_url">অসমর্থিত বা ভুল YouTube লিংক! সঠিক লিংক দিন।</string>
+    <string name="error_empty_url">দয়া করে একটি YouTube ভিডিওর লিংক দিন।</string>
+    <string name="error_invalid_count">বক্স সংখ্যা কমপক্ষে ১ হতে হবে।</string>
+</resources>
